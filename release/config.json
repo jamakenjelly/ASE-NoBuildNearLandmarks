@@ -1,0 +1,46 @@
+{
+  "NoBuildNearLandmarks": {
+    "Enabled": true,
+    "DebugMode": true,
+    "LandmarkRescanIntervalSeconds": 60,
+    "MaxClassificationsPerTick": 50,
+    "BlockedMessage": "Building blocked",
+    "Landmarks": {
+      "Obelisk": {
+        "Enabled": true,
+        "RadiusUnits": 3000
+      },
+      "MissionTerminal": {
+        "Enabled": true,
+        "RadiusUnits": 3000
+      },
+      "ExtinctionTerminal": {
+        "Enabled": true,
+        "RadiusUnits": 750
+      },
+      "TributeTerminal": {
+        "Enabled": true,
+        "RadiusUnits": 1200
+      },
+      "TekCavePortal": {
+        "Enabled": true,
+        "RadiusUnits": 1200
+      },
+      "SpawnPoint": {
+        "Enabled": true,
+        "RadiusUnits": 1200
+      }
+    },
+    "CustomLandmarks": [],
+    "AllowedStructures": [
+      "SleepingBag",
+      "BearTrap",
+      "LargeBearTrap",
+      "SpikeWall",
+      "MetalSpikeWall"
+    ],
+    "AdminsBypass": false,
+    "FoundationSizeUnits": 300,
+    "ShowRemainingDistance": true
+  }
+}

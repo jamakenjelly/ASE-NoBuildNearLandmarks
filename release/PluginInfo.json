@@ -1,0 +1,6 @@
+{
+  "FullName": "NoBuildNearLandmarks",
+  "Description": "Blocks structure placement near map-owned landmark actors (obelisks, tribute/mission terminals, player spawn points). Split out of PVPVE's build-restriction feature so it runs independently.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56
+}

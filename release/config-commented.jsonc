@@ -1,0 +1,32 @@
+{
+  "NoBuildNearLandmarks": {
+    "Enabled": true,
+    "DebugMode": true,
+    "AdminsBypass": false, // false = admins are blocked too
+    "LandmarkRescanIntervalSeconds": 60,
+    "MaxClassificationsPerTick": 50,
+
+    "BlockedMessage": "Building blocked",
+    "FoundationSizeUnits": 300, // 300 ARK units = 1 foundation for the player message
+    "ShowRemainingDistance": true,
+
+    "Landmarks": {
+      "Obelisk": { "Enabled": true, "RadiusUnits": 3000 },
+      "MissionTerminal": { "Enabled": true, "RadiusUnits": 3000 },
+      "ExtinctionTerminal": { "Enabled": true, "RadiusUnits": 750 },
+      "TributeTerminal": { "Enabled": true, "RadiusUnits": 1200 },
+      "TekCavePortal": { "Enabled": true, "RadiusUnits": 1200 },
+      "SpawnPoint": { "Enabled": true, "RadiusUnits": 1200 }
+    },
+
+    "CustomLandmarks": [],
+
+    "AllowedStructures": [
+      "SleepingBag",
+      "BearTrap",
+      "LargeBearTrap",
+      "SpikeWall",
+      "MetalSpikeWall"
+    ]
+  }
+}
